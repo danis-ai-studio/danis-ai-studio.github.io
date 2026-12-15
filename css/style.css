@@ -233,3 +233,9 @@ dialog button{display:block;margin:0 0 10px auto;width:42px;height:42px;border-r
 @media (max-width:360px){h2{font-size:22px}.group-head h3{font-size:19px}.facts b{font-size:16px}.facts span{font-size:11.5px;overflow-wrap:anywhere}.price b{font-size:20px}.jump a{font-size:12.5px;overflow-wrap:anywhere}}
 @media (prefers-reduced-motion:reduce){.marquee{overflow-x:auto;-webkit-mask:none;mask:none}.clip.clone{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}.circuit .pulses{display:none}}
+.lang{flex:none;white-space:nowrap}
+@media(max-width:400px){
+ .top{gap:8px;padding-inline:10px}
+ .logo{font-size:14px;gap:6px}
+ .lang a,.lang b{padding:9px 9px}
+}
